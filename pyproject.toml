@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-rag"
+version = "0.1.0"
+description = "An Agentic RAG system built with Haystack"
+requires-python = ">=3.10"
+dependencies = [
+    "haystack-ai>=2.0",
+    "google-ai-haystack>=4.0",
+    "pydantic-settings>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+]
+
+# Tell hatchling where to find the package (src layout)
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentic_rag"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
