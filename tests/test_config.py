@@ -26,6 +26,7 @@ def test_config_loads_with_env_vars(monkeypatch):
     config = Settings()
     assert config.google_api_key == "test-key-not-real"
     assert config.generation_model == "gemini-2.0-flash"
+    assert config.embedding_model == "gemini-embedding-001"
 
 
 def test_config_fails_without_api_key(monkeypatch):

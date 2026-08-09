@@ -9,7 +9,7 @@ description = "An Agentic RAG system built with Haystack"
 requires-python = ">=3.10"
 dependencies = [
     "haystack-ai>=2.0",
-    "google-ai-haystack>=4.0",
+    "google-genai-haystack>=0.1.0",
     "pydantic-settings>=2.0",
     "python-dotenv>=1.0",
 ]

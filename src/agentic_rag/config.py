@@ -27,7 +27,7 @@ class Settings(BaseSettings):
 
     # --- Models ---
     generation_model: str = "gemini-2.0-flash"
-    embedding_model: str = "text-embedding-004"
+    embedding_model: str = "gemini-embedding-001"
 
 
 # Singleton instance — import this, not the class

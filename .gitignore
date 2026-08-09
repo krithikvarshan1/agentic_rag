@@ -24,3 +24,6 @@ Thumbs.db
 # Data files (keep the folder, ignore contents)
 data/*
 !data/.gitkeep
+
+# Learning exercises (local only)
+examples/
